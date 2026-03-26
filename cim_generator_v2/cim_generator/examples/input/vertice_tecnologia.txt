@@ -1,0 +1,158 @@
+DADOS DA EMPRESA — VERTICE TECNOLOGIA S.A.
+Documento de Referência | Uso Interno
+
+================================================================================
+VISÃO GERAL DA EMPRESA
+================================================================================
+
+Razão Social: Vertice Tecnologia S.A.
+CNPJ: 12.345.678/0001-99
+Fundação: 2015, São Paulo, Brasil
+Sede: Av. Faria Lima, 3.477 — Itaim Bibi, São Paulo, SP
+Setor: Software B2B | SaaS | Gestão Financeira
+Website: www.vertice.com.br
+
+A Vertice Tecnologia S.A. é uma empresa brasileira de software como serviço (SaaS) 
+especializada em gestão financeira e contabilidade para pequenas e médias empresas (PMEs). 
+Fundada em 2015 por um grupo de engenheiros e CFOs experientes, a companhia atende 
+atualmente mais de 4.200 clientes ativos em todo o Brasil.
+
+A plataforma da Vertice integra módulos de contas a pagar, contas a receber, fluxo de caixa, 
+conciliação bancária e geração de relatórios contábeis, com integrações nativas aos principais 
+bancos brasileiros e às plataformas de e-commerce.
+
+================================================================================
+PRODUTOS E SERVIÇOS
+================================================================================
+
+1. Vertice Core — Plataforma principal de gestão financeira (SaaS)
+   - Módulos: AP, AR, fluxo de caixa, conciliação bancária, DRE automática
+   - Preço: R$ 499/mês (plano Essencial) a R$ 1.499/mês (plano Enterprise)
+   - NPS médio: 72
+
+2. Vertice API — API financeira para integração com ERPs e marketplaces
+   - Modelo: consumo por chamada (pay-per-use), R$ 0,08/chamada acima de 10.000/mês
+   - Clientes: 38 parceiros integrados (ERPs, plataformas de e-commerce, fintechs)
+
+3. Vertice Analytics — Módulo de BI financeiro (lançado em Jan/2024)
+   - Add-on ao Vertice Core: R$ 299/mês adicional
+   - Adoção atual: 18% da base de clientes ativos
+
+================================================================================
+MODELO DE RECEITA
+================================================================================
+
+Receita recorrente mensal (MRR) baseada em assinaturas SaaS com contratos de 12 a 24 meses.
+Churn anual (gross): 8,2% (benchmark do setor estimado em 12-15% para PMEs).
+Expansão de receita (NRR): 118% — clientes existentes expandem plano em média.
+CAC médio: R$ 2.800 por cliente.
+LTV médio estimado: R$ 34.200 por cliente.
+LTV/CAC: 12,2x.
+
+================================================================================
+DESEMPENHO FINANCEIRO — EXERCÍCIOS 2022 A 2024
+================================================================================
+
+                          2022          2023          2024
+Receita Bruta (R$ mi)    18,4          27,9          41,3
+  — Assinaturas          16,1          24,2          35,8
+  — API & Serviços        2,3           3,7           5,5
+Deduções / Impostos      (1,8)         (2,7)         (4,0)
+Receita Líquida          16,6          25,2          37,3
+CMV / COGS               (4,1)         (5,8)         (8,1)
+Lucro Bruto              12,5          19,4          29,2
+Margem Bruta (%)         75,3%         77,0%         78,3%
+Despesas Operacionais   (14,2)        (18,6)        (24,1)
+  — P&D                  (5,8)         (7,4)         (9,2)
+  — S&M                  (5,3)         (7,2)         (9,8)
+  — G&A                  (3,1)         (4,0)         (5,1)
+EBITDA                   (1,7)          0,8           5,1
+Margem EBITDA (%)        neg.          3,2%         13,7%
+Resultado Líquido        (2,9)         (0,4)          2,1
+Clientes Ativos          2.180         3.250         4.220
+ARR (R$ mi)             18,4          27,9          41,3
+MRR médio (R$ mil)       1.533         2.325         3.442
+
+================================================================================
+BALANÇO PATRIMONIAL — 31/12/2024
+================================================================================
+
+ATIVO
+  Circulante
+    Caixa e Equivalentes                   R$ 8,2 milhões
+    Contas a Receber (líq.)               R$ 3,4 milhões
+    Outros Ativos Circulantes             R$ 1,1 milhões
+  Total Circulante                        R$ 12,7 milhões
+
+  Não Circulante
+    Imobilizado (líq.)                    R$ 1,8 milhões
+    Intangíveis (software capitalizado)   R$ 4,6 milhões
+    Outros NC                             R$ 0,4 milhões
+  Total Não Circulante                    R$ 6,8 milhões
+
+TOTAL ATIVO                               R$ 19,5 milhões
+
+PASSIVO
+  Circulante
+    Fornecedores                          R$ 1,2 milhões
+    Receita Diferida (contratos antecip.) R$ 5,8 milhões
+    Outras Obrigações                     R$ 0,9 milhões
+  Total Circulante                        R$ 7,9 milhões
+
+  Não Circulante
+    Dívida de LP (debêntures)             R$ 3,5 milhões
+    Outros NC                             R$ 0,3 milhões
+  Total Não Circulante                    R$ 3,8 milhões
+
+PATRIMÔNIO LÍQUIDO
+  Capital Social + APIC                   R$ 14,2 milhões
+  Prejuízos Acumulados                   (R$ 6,4 milhões)
+  Total PL                                R$ 7,8 milhões
+
+TOTAL PASSIVO + PL                        R$ 19,5 milhões
+
+================================================================================
+FLUXO DE CAIXA — EXERCÍCIO 2024
+================================================================================
+
+Caixa Inicial (01/01/2024)               R$ 4,1 milhões
+
+Atividades Operacionais
+  Lucro Líquido                          R$ 2,1 milhões
+  Depreciação e Amortização              R$ 1,4 milhões
+  Variação em Capital de Giro            R$ 0,6 milhões
+  Caixa Gerado por Operações             R$ 4,1 milhões
+
+Atividades de Investimento
+  CAPEX (servidores e infraestrutura)   (R$ 0,8 milhões)
+  Desenvolvimento capitalizado (P&D)    (R$ 2,1 milhões)
+  Caixa Usado em Investimentos          (R$ 2,9 milhões)
+
+Atividades de Financiamento
+  Emissão de debêntures                  R$ 3,5 milhões
+  Pagamento de dívida anterior          (R$ 0,6 milhões)
+  Caixa Gerado por Financiamentos        R$ 2,9 milhões
+
+Variação Líquida de Caixa               R$ 4,1 milhões
+Caixa Final (31/12/2024)                R$ 8,2 milhões
+
+================================================================================
+INFORMAÇÕES ADICIONAIS
+================================================================================
+
+Rodada de Investimento:
+  - Seed (2016): R$ 2,5 mi — Anjo
+  - Série A (2019): R$ 8,0 mi — Fundo VC regional
+  - Série B em negociação (2025): buscando R$ 25-35 mi para expansão
+
+Equipe:
+  - Total de colaboradores: 87
+  - Engenharia e Produto: 38
+  - Comercial e CS: 29
+  - G&A: 20
+
+Propriedade Intelectual:
+  - 1 patente depositada (processo de conciliação bancária automatizada)
+  - Código-fonte proprietário, sem dependência de licenças críticas de terceiros
+
+Certificações: SOC 2 Type II (em andamento), ISO 27001 (previsto para 2025)

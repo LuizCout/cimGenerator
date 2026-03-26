@@ -1,0 +1,47 @@
+# CIM Generator — .gitignore
+
+# Segredos
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Pytest e coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+
+# Cache do CIM Generator
+.cim_cache/
+
+# Saídas geradas (não versionar relatórios)
+output/
+!output/.gitkeep
+
+# Logs
+logs/*.log
+!logs/.gitkeep
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Uploads temporários
+tmp_*/
+uploads/
